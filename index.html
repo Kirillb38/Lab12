@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+        </header>
+        
+        <div class="content">
+            <div class="difficulty-section">
+                <h2>Виберіть рівень складності</h2>
+                <div class="difficulty-options">
+                    <div class="difficulty-btn" data-level="beginner">Початківець</div>
+                    <div class="difficulty-btn" data-level="intermediate">Середній</div>
+                    <div class="difficulty-btn" data-level="advanced">Просунутий</div>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress"></div>
+                </div>
+            </div>
+            
+            <div class="test-section">
+                <h2>Тестування знань</h2>
+                <div id="questions-container">
+                </div>
+            </div>
+            
+            <div class="validation-section">
+                <h2>Контактна інформація</h2>
+                <form id="user-form">
+                    <div class="form-group">
+                        <label for="name">Ім'я:</label>
+                        <input type="text" id="name" name="name" placeholder="Введіть ваше ім'я">
+                        <div class="error" id="name-error">Будь ласка, введіть ваше ім'я</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Введіть ваш email">
+                        <div class="error" id="email-error">Будь ласка, введіть коректний email</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="language">Мова, яку вивчаєте:</label>
+                        <select id="language" name="language">
+                            <option value="">Виберіть мову</option>
+                            <option value="english">Англійська</option>
+                            <option value="german">Німецька</option>
+                            <option value="french">Французька</option>
+                            <option value="spanish">Іспанська</option>
+                        </select>
+                        <div class="error" id="language-error">Будь ласка, виберіть мову</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="comments">Коментарі (необов'язково):</label>
+                        <textarea id="comments" name="comments" rows="3" placeholder="Ваші коментарі..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn" id="submit-btn">Перевірити результати</button>
+                </form>
+            </div>
+            
+            <div class="result-section" id="result-section">
+                <h2 class="result-title">Ваш результат</h2>
+                <div class="score" id="score">0/0</div>
+                <div id="feedback" class="feedback"></div>
+                <button class="btn" id="restart-btn">Пройти тест знову</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
